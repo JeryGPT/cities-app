@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "name": "Nowy Jork",
+    "slug": "new-york",
+    "country": "Stany Zjednoczone",
+    "continent": "Ameryka Północna",
+    "daily_cost_pln": 900,
+    "description": "Tętniąca życiem metropolia znana z Times Square, Central Parku, Statuy Wolności i światowej klasy muzeów."
+  },
+  {
+    "id": 2,
+    "name": "Barcelona",
+    "slug": "barcelona",
+    "country": "Hiszpania",
+    "continent": "Europa",
+    "daily_cost_pln": 550,
+    "description": "Nadmorskie miasto słynące z architektury Gaudíego, bazyliki Sagrada Família, plaż i klimatycznych dzielnic."
+  },
+  {
+    "id": 3,
+    "name": "Tokio",
+    "slug": "tokyo",
+    "country": "Japonia",
+    "continent": "Azja",
+    "daily_cost_pln": 600,
+    "description": "Nowoczesna metropolia łącząca futurystyczne dzielnice, tradycyjne świątynie, ogrody i wyjątkową kuchnię."
+  },
+  {
+    "id": 4,
+    "name": "Paryż",
+    "slug": "paris",
+    "country": "Francja",
+    "continent": "Europa",
+    "daily_cost_pln": 700,
+    "description": "Miasto sztuki i romantycznej architektury, z Wieżą Eiffla, Luwrem, katedrą Notre-Dame i licznymi kawiarniami."
+  },
+  {
+    "id": 5,
+    "name": "Rzym",
+    "slug": "rome",
+    "country": "Włochy",
+    "continent": "Europa",
+    "daily_cost_pln": 550,
+    "description": "Historyczna stolica Włoch z Koloseum, Forum Romanum, Watykanem i znakomitą kuchnią."
+  },
+  {
+    "id": 6,
+    "name": "Lizbona",
+    "slug": "lisbon",
+    "country": "Portugalia",
+    "continent": "Europa",
+    "daily_cost_pln": 400,
+    "description": "Malownicze miasto na wzgórzach, znane z żółtych tramwajów, dzielnicy Alfama, punktów widokowych i muzyki fado."
+  },
+  {
+    "id": 7,
+    "name": "Praga",
+    "slug": "prague",
+    "country": "Czechy",
+    "continent": "Europa",
+    "daily_cost_pln": 350,
+    "description": "Urokliwa stolica z gotyckim mostem Karola, Zamkiem Praskim, zabytkowym rynkiem i piękną starówką."
+  },
+  {
+    "id": 8,
+    "name": "Amsterdam",
+    "slug": "amsterdam",
+    "country": "Niderlandy",
+    "continent": "Europa",
+    "daily_cost_pln": 650,
+    "description": "Miasto kanałów, rowerów i muzeów, w tym Rijksmuseum i Muzeum Van Gogha, z charakterystyczną zabudową."
+  },
+  {
+    "id": 9,
+    "name": "Dubaj",
+    "slug": "dubai",
+    "country": "Zjednoczone Emiraty Arabskie",
+    "continent": "Azja",
+    "daily_cost_pln": 750,
+    "description": "Miasto futurystycznych wieżowców, luksusowych centrów handlowych, sztucznych wysp i pustynnych wycieczek."
+  },
+  {
+    "id": 10,
+    "name": "Bangkok",
+    "slug": "bangkok",
+    "country": "Tajlandia",
+    "continent": "Azja",
+    "daily_cost_pln": 250,
+    "description": "Energetyczna stolica z bogato zdobionymi świątyniami, pałacem królewskim, targami ulicznymi i kuchnią tajską."
+  },
+  {
+    "id": 11,
+    "name": "Singapur",
+    "slug": "singapore",
+    "country": "Singapur",
+    "continent": "Azja",
+    "daily_cost_pln": 650,
+    "description": "Nowoczesne miasto-państwo z ogrodami Gardens by the Bay, Marina Bay Sands i wielokulturową sceną kulinarną."
+  },
+  {
+    "id": 12,
+    "name": "Seul",
+    "slug": "seoul",
+    "country": "Korea Południowa",
+    "continent": "Azja",
+    "daily_cost_pln": 450,
+    "description": "Dynamiczna stolica oferująca pałace królewskie, tradycyjne dzielnice hanok, nowoczesne zakupy i kulturę K-pop."
+  },
+  {
+    "id": 13,
+    "name": "Kapsztad",
+    "slug": "cape-town",
+    "country": "Republika Południowej Afryki",
+    "continent": "Afryka",
+    "daily_cost_pln": 400,
+    "description": "Miasto położone między oceanem a górami, z Górą Stołową, przylądkiem Dobrej Nadziei i pięknymi plażami."
+  },
+  {
+    "id": 14,
+    "name": "Marrakesz",
+    "slug": "marrakech",
+    "country": "Maroko",
+    "continent": "Afryka",
+    "daily_cost_pln": 250,
+    "description": "Barwne miasto pełne suków, pałaców, ogrodów i tradycyjnej architektury, z tętniącym życiem placem Dżamaa al-Fina."
+  },
+  {
+    "id": 15,
+    "name": "Sydney",
+    "slug": "sydney",
+    "country": "Australia",
+    "continent": "Australia i Oceania",
+    "daily_cost_pln": 750,
+    "description": "Nadmorska metropolia znana z gmachu Opery, mostu Harbour Bridge, zatoki i słynnej plaży Bondi."
+  },
+  {
+    "id": 16,
+    "name": "Rio de Janeiro",
+    "slug": "rio-de-janeiro",
+    "country": "Brazylia",
+    "continent": "Ameryka Południowa",
+    "daily_cost_pln": 400,
+    "description": "Miasto plaż i muzyki, z pomnikiem Chrystusa Odkupiciela, górą Sugarloaf i plażami Copacabana oraz Ipanema."
+  },
+  {
+    "id": 17,
+    "name": "Buenos Aires",
+    "slug": "buenos-aires",
+    "country": "Argentyna",
+    "continent": "Ameryka Południowa",
+    "daily_cost_pln": 300,
+    "description": "Miasto o europejskim charakterze, słynące z tanga, kolorowej dzielnicy La Boca, kawiarni i szerokich alei."
+  },
+  {
+    "id": 18,
+    "name": "Meksyk",
+    "slug": "mexico-city",
+    "country": "Meksyk",
+    "continent": "Ameryka Północna",
+    "daily_cost_pln": 350,
+    "description": "Rozległa stolica z historycznym centrum, muzeum antropologicznym, dzielnicą Coyoacán i pobliskimi ruinami Teotihuacán."
+  },
+  {
+    "id": 19,
+    "name": "Reykjavík",
+    "slug": "reykjavik",
+    "country": "Islandia",
+    "continent": "Europa",
+    "daily_cost_pln": 850,
+    "description": "Kameralna stolica będąca świetną bazą do odkrywania gejzerów, wodospadów, gorących źródeł i zorzy polarnej."
+  },
+  {
+    "id": 20,
+    "name": "Vancouver",
+    "slug": "vancouver",
+    "country": "Kanada",
+    "continent": "Ameryka Północna",
+    "daily_cost_pln": 700,
+    "description": "Zielone miasto między oceanem a górami, atrakcyjne dzięki Stanley Park, nabrzeżu, plażom i szlakom przyrodniczym."
+  },
+  {
+    "id": 21,
+    "name": "Świdnik",
+    "slug": "swidnik",
+    "country": "Polska",
+    "continent": "Europa",
+    "daily_cost_pln": 180,
+    "description": "Miasto w województwie lubelskim, znane z tradycji lotniczych i historii przemysłu śmigłowcowego. Warto zobaczyć m.in. zabytkowy kościół pw. NMP Matki Kościoła, zielone tereny miejskie oraz odwiedzić pobliski Lublin."
+  }
+]
