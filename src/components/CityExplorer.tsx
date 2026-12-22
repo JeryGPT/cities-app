@@ -9,6 +9,15 @@ export default function CityExplorer({ cities }: { cities: City[] }) {
     const [query, setQuery] = useState("");
     const [continent, setContinent] = useState("all");
     const [sort, setSort] = useState<SortOption>("default");
+    const [likes, setLikes] = useState<{ [cityId: string]: boolean }>({});
+
+    const [favoriteIds, setFavoriteIds] = useState<number[]>([]);
+
+    function toggleFavorite(id: number) {
+        setFavoriteIds(prev =>
+            prev.includes(id) ? prev.filter(favId => favId !== id) : [...prev, id]
+        );
+    }
 
     const continents = [...new Set(cities.map(city => city.continent))];
 
@@ -22,6 +31,8 @@ export default function CityExplorer({ cities }: { cities: City[] }) {
             return 0;
         });
 
+    
+
     return (
         <>
             <CityFilters
@@ -33,7 +44,12 @@ export default function CityExplorer({ cities }: { cities: City[] }) {
                 sort={sort}
                 onSortChange={setSort}
             />
-            <CityList cities={visibleCities} />
+            <p className="mb-6">Ulubione miasta: {favoriteIds.length}</p>
+            <CityList
+                cities={visibleCities}
+                favoriteIds={favoriteIds}
+                onToggleFavorite={toggleFavorite}
+            />
         </>
     )
 }
